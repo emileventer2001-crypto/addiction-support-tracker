@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Addiction Support Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Addiction Support Tracker</h1>
+      <p>Keep your recovery plan simple, clear, and easy to use every day.</p>
+    </header>
+
+    <main>
+      <section class="card" id="checkin-section">
+        <h2>Daily Check-In</h2>
+        <form id="checkin-form">
+          <label>How are you feeling today?</label>
+          <select id="mood" required>
+            <option value="">Choose mood</option>
+            <option value="Calm">Calm</option>
+            <option value="Nervous">Nervous</option>
+            <option value="Stressed">Stressed</option>
+            <option value="Hopeful">Hopeful</option>
+            <option value="Tired">Tired</option>
+          </select>
+
+          <label>What triggered you today?</label>
+          <input type="text" id="trigger" placeholder="People, places, emotions" />
+
+          <label>What is your main goal today?</label>
+          <input type="text" id="goal" placeholder="Stay sober, practice self-care" />
+
+          <label>Small win or progress</label>
+          <textarea id="win" rows="3" placeholder="Write one small success..."></textarea>
+
+          <button type="submit">Save Check-In</button>
+        </form>
+      </section>
+
+      <section class="card" id="strategies-section">
+        <h2>Coping Strategies</h2>
+        <ul id="strategy-list">
+          <li>Breathe slowly for 5 minutes</li>
+          <li>Call a trusted support person</li>
+          <li>Go for a short walk</li>
+          <li>Write down a positive reminder</li>
+          <li>Use a grounding exercise</li>
+        </ul>
+      </section>
+
+      <section class="card" id="support-section">
+        <h2>Support Contacts</h2>
+        <div class="row-inputs">
+          <input type="text" id="contact-name" placeholder="Name" />
+          <input type="text" id="contact-info" placeholder="Phone or email" />
+          <button id="add-contact" type="button">Add</button>
+        </div>
+        <ul id="contact-list"></ul>
+      </section>
+
+      <section class="card" id="progress-section">
+        <h2>Recent Progress</h2>
+        <div id="progress-entries" class="progress-list">
+          <p class="empty">No check-ins yet. Add one above.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
